@@ -1,0 +1,58 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:short_grass": 57,
+      "minecraft:tall_grass": 1,
+      "minecraft:nether_wart": 30,
+      "minecraft:dirt": 2,
+      "minecraft:poppy": 1,
+      "minecraft:grass_block": 4,
+      "minecraft:glowstone": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 6,
+      "minecraft:time_since_rest": 7686,
+      "minecraft:walk_one_cm": 37852,
+      "minecraft:leave_game": 13,
+      "minecraft:walk_under_water_one_cm": 219,
+      "minecraft:damage_taken": 10974,
+      "minecraft:damage_dealt": 92,
+      "minecraft:play_time": 38612,
+      "minecraft:jump": 681,
+      "minecraft:time_since_death": 7665,
+      "minecraft:interact_with_furnace": 1,
+      "minecraft:sprint_one_cm": 143152,
+      "minecraft:open_chest": 41,
+      "minecraft:fall_one_cm": 113559,
+      "minecraft:swim_one_cm": 612,
+      "minecraft:total_world_time": 38612,
+      "minecraft:fly_one_cm": 169679,
+      "minecraft:walk_on_water_one_cm": 1541,
+      "minecraft:deaths": 29
+    },
+    "minecraft:picked_up": {
+      "minecraft:nether_wart": 92,
+      "minecraft:dirt": 12,
+      "minecraft:glowstone_dust": 4,
+      "minecraft:armadillo_scute": 1,
+      "minecraft:wheat_seeds": 3
+    },
+    "minecraft:killed_by": {
+      "minecraft:skeleton": 5,
+      "minecraft:creeper": 3,
+      "minecraft:zombified_piglin": 2,
+      "minecraft:spider": 1,
+      "minecraft:zombie": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:firework_rocket": 2343,
+      "minecraft:iron_block": 68,
+      "minecraft:paper": 861
+    },
+    "minecraft:used": {
+      "minecraft:nether_wart": 30,
+      "minecraft:dirt": 6
+    }
+  },
+  "DataVersion": 4671
+}
